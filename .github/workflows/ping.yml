@@ -7,7 +7,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   ping:
-    runs-on: depot-ubuntu-24.04
+    runs-on: blacksmith-2vcpu-ubuntu-2404
     steps:
       - name: Curl the watcher route (auth via secret)
         run: |
